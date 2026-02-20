@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ASB BURO — Bureau d’Études de Stabilité | Rhode-Saint-Genèse</title>
+  <meta name="description" content="ASB BURO — Bureau d’études de stabilité en Belgique. Conception, dimensionnement et optimisation de structures. Contact : info@asb-buro.be — 0494 33 50 76." />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ASB BURO — Bureau d’Études de Stabilité" />
+  <meta property="og:description" content="Études de stabilité, dimensionnement et optimisation de structures en Belgique." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_BE" />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a2e;
+      --muted:#a9b4c7;
+      --text:#eef2ff;
+      --accent:#5dd6c2;
+      --line:rgba(255,255,255,.10);
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% 10%, rgba(93,214,194,.18), transparent 55%),
+        radial-gradient(900px 600px at 90% 0%, rgba(130,160,255,.12), transparent 55%),
+        linear-gradient(180deg, #070b14 0%, var(--bg) 55%, #070b14 100%);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 60px;}
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(12px);
+      background: linear-gradient(180deg, rgba(7,11,20,.85) 0%, rgba(7,11,20,.55) 100%);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      max-width:var(--max); margin:0 auto; padding:14px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+    }
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+    .logo{
+      width:38px;height:38px;border-radius:12px;
+      background: linear-gradient(135deg, rgba(93,214,194,.95), rgba(130,160,255,.85));
+      box-shadow: 0 10px 30px rgba(93,214,194,.15);
+    }
+    .brand strong{letter-spacing:.3px}
+    .links{display:flex; gap:14px; flex-wrap:wrap}
+    .links a{
+      text-decoration:none;
+      color:var(--muted);
+      padding:8px 10px; border-radius:12px;
+      border:1px solid transparent;
+    }
+    .links a:hover{color:var(--text); border-color:var(--line); background: rgba(255,255,255,.03)}
+    .hero{
+      padding:46px 0 22px;
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr; padding-top:26px}
+    }
+    .card{
+      background: rgba(15,26,46,.72);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero-left{padding:28px}
+    h1{margin:0 0 10px; font-size: clamp(28px, 3.2vw, 44px); line-height:1.12}
+    .subtitle{color:var(--muted); font-size: 16px; margin:0 0 18px; max-width: 60ch}
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 14px; border-radius:14px;
+      border:1px solid var(--line);
+      text-decoration:none;
+      font-weight:600;
+      gap:10px;
+      background: rgba(255,255,255,.04);
+    }
+    .btn.primary{
+      border-color: rgba(93,214,194,.45);
+      background: linear-gradient(135deg, rgba(93,214,194,.18), rgba(130,160,255,.10));
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .hero-right{padding:22px}
+    .mini{
+      padding:16px; border-radius:16px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.15);
+      margin-bottom:12px;
+    }
+    .mini h3{margin:0 0 6px; font-size:14px; color:var(--muted); font-weight:600}
+    .mini p{margin:0; font-size:15px}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+      margin-top:18px;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+    .service{padding:18px}
+    .service h3{margin:0 0 8px; font-size:16px}
+    .service p{margin:0; color:var(--muted); font-size:14px}
+    section{margin-top:18px}
+    .section-card{padding:22px}
+    h2{margin:0 0 10px; font-size:22px}
+    .two{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      margin-top:12px;
+    }
+    @media (max-width: 900px){ .two{grid-template-columns:1fr} }
+    ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    li{margin:6px 0}
+    .contact{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){ .contact{grid-template-columns:1fr} }
+    .contact .box{padding:18px}
+    .label{color:var(--muted); font-size:13px; margin:0 0 6px}
+    .value{margin:0; font-size:15px}
+    footer{
+      margin-top:26px;
+      color: var(--muted);
+      text-align:center;
+      font-size:13px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size:13px;
+    }
+    .divider{height:1px;background:var(--line);margin:14px 0}
+  </style>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "ASB BURO",
+    "description": "Bureau d’études de stabilité et ingénierie structurelle en Belgique.",
+    "email": "info@asb-buro.be",
+    "telephone": "+32 494 33 50 76",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "1640",
+      "addressLocality": "Rhode-Saint-Genèse",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Belgique"
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="ASB BURO accueil">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <strong>ASB BURO</strong><br/>
+          <span style="color:var(--muted); font-size:13px;">Bureau d’Études de Stabilité</span>
+        </div>
+      </a>
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#methode">Méthode</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <div class="hero">
+      <div class="card hero-left">
+        <div class="pill">🇧🇪 Belgique • Rhode-Saint-Genèse</div>
+        <h1>Études de stabilité<br/>fiables, claires et pragmatiques.</h1>
+        <p class="subtitle">
+          ASB BURO accompagne architectes, entrepreneurs, promoteurs et particuliers
+          pour le <strong>dimensionnement</strong>, la <strong>vérification</strong> et l’<strong>optimisation</strong> des structures,
+          avec une attention particulière à la faisabilité chantier et à la conformité normative.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="mailto:info@asb-buro.be?subject=Demande%20d%E2%80%99informations%20%E2%80%94%20ASB%20BURO">✉️ Demander un avis</a>
+          <a class="btn" href="tel:+32494335076">📞 Appeler 0494 33 50 76</a>
+          <a class="btn" href="#contact">📍 Coordonnées</a>
+        </div>
+
+        <div class="grid" id="services">
+          <div class="card service">
+            <h3>Conception & dimensionnement</h3>
+            <p>Structures béton, acier et bois — du résidentiel aux projets plus complexes.</p>
+          </div>
+          <div class="card service">
+            <h3>Optimisation & variantes</h3>
+            <p>Recherche de solutions efficaces, rationnelles et compatibles avec le chantier.</p>
+          </div>
+          <div class="card service">
+            <h3>Notes de calcul & plans</h3>
+            <p>Dossiers structurés et lisibles, facilitant la validation et l’exécution.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card hero-right">
+        <div class="mini">
+          <h3>Réactivité</h3>
+          <p>Un échange simple, des réponses concrètes, et un suivi professionnel du projet.</p>
+        </div>
+        <div class="mini">
+          <h3>Rigueur</h3>
+          <p>Calculs documentés, hypothèses transparentes, conformité aux normes applicables.</p>
+        </div>
+        <div class="mini">
+          <h3>Pragmatisme chantier</h3>
+          <p>Des solutions pensées pour être construites, avec une attention aux détails.</p>
+        </div>
+        <div class="divider"></div>
+        <p style="margin:0; color:var(--muted); font-size:14px;">
+          Besoin d’une étude de stabilité ou d’un avis sur une variante structurelle ?<br/>
+          Écris-nous : <a href="mailto:info@asb-buro.be">info@asb-buro.be</a>
+        </p>
+      </aside>
+    </div>
+
+    <section id="methode" class="card section-card">
+      <h2>Notre méthode</h2>
+      <div class="two">
+        <div>
+          <p style="margin:0; color:var(--muted);">
+            Chaque projet est différent. Notre approche vise à trouver le bon équilibre entre
+            <strong>sécurité</strong>, <strong>coût</strong>, <strong>simplicité d’exécution</strong> et <strong>durabilité</strong>.
+          </p>
+          <ul>
+            <li>Analyse du projet et des contraintes (architecture, géotechnique, chantier).</li>
+            <li>Modélisation et dimensionnement des éléments porteurs.</li>
+            <li>Propositions de variantes et optimisation si nécessaire.</li>
+            <li>Livrables clairs : notes de calcul, schémas, recommandations.</li>
+          </ul>
+        </div>
+        <div>
+          <p style="margin:0; color:var(--muted);">
+            Nous travaillons en collaboration avec les acteurs du projet afin de sécuriser les décisions
+            techniques et fluidifier l’exécution.
+          </p>
+          <ul>
+            <li>Communication directe et efficace.</li>
+            <li>Hypothèses explicites et traçables.</li>
+            <li>Priorité à la faisabilité et à la cohérence globale.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card section-card">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="card box">
+          <p class="label">Email</p>
+          <p class="value"><a href="mailto:info@asb-buro.be">info@asb-buro.be</a></p>
+
+          <p class="label" style="margin-top:12px;">Téléphone</p>
+          <p class="value"><a href="tel:+32494335076">0494 33 50 76</a></p>
+
+          <p class="label" style="margin-top:12px;">Adresse</p>
+          <p class="value">1640 Rhode-Saint-Genèse<br/>Belgique</p>
+        </div>
+
+        <div class="card box">
+          <p class="label">Demande rapide</p>
+          <p class="value" style="color:var(--muted);">
+            Envoyez : type de projet, adresse/commune, plans (PDF), photos si utile,
+            et l’échéance souhaitée. Nous vous répondrons avec les prochaines étapes.
+          </p>
+          <div class="cta-row" style="margin-top:14px;">
+            <a class="btn primary" href="mailto:info@asb-buro.be?subject=Demande%20d%E2%80%99%C3%A9tude%20de%20stabilit%C3%A9%20%E2%80%94%20ASB%20BURO&body=Bonjour%2C%0A%0AType%20de%20projet%20%3A%20%0AAdresse%20%2F%20commune%20%3A%20%0AStade%20%3A%20(avant-projet%2C%20permis%2C%20ex%C3%A9cution)%0AEch%C3%A9ance%20%3A%20%0ADocuments%20%3A%20(plans%2C%20PDF%2C%20etc.)%0A%0AMerci%2C">✉️ Envoyer un email</a>
+            <a class="btn" href="tel:+32494335076">📞 Appeler</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="margin-bottom:8px;">© <span id="year"></span> ASB BURO — Bureau d’Études de Stabilité</div>
+      <div>1640 Rhode-Saint-Genèse • Belgique • <a href="mailto:info@asb-buro.be">info@asb-buro.be</a></div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
